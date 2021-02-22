@@ -8,12 +8,3 @@
     * Clone API Project or use shared API's
     * Git Repo
 2. GO GO
-
-
-## Points
-* migrate to functional components
-
-## Source
-* [React](https://reactjs.org/)
-* [Create React App](https://create-react-app.dev/)
-* [Material UI](https://material-ui.com/)

@@ -4,7 +4,6 @@
     * Create App by `npx create-react-app`
     * Run First Time
     * Add Material UI
-    * 
     * Clone API Project or use shared API's
     * Git Repo
 2. Day

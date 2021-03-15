@@ -33,5 +33,6 @@
 8. Day
     * Interseptors, spinner
 9. Day
-    * Validators, Forms, formik? 
+    * Validators, Forms, 
+    * error-boundaries
 

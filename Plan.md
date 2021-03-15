@@ -4,23 +4,23 @@
     * Create App by `npx create-react-app`
     * Run First Time
     * Add Material UI
-    * Clone API Project or use shared API's
-    * Git Repo
-2. Day
     * First Component 
     * First Props 
     * First State 
     * First Hook
-    * Layout, Header, Content
     * List Component with Fake Data
+    * Add New Item by Input
+2. Day
+    * Routes
+    * Layout, Header, Content
+    
 3. Day
     * List Item Component, 
     * Client Filter (hook)
     * Remove By hook
-    * Add New Item by Input
 4. Day
     * new Page Tasks List
-    * Routes
+    
     * add Links to Header (Appbar) / Side bar
     * Create, Edit
     * something more? 
